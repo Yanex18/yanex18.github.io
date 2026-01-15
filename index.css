@@ -1,0 +1,108 @@
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  background-color: #fff;
+  color: #111;
+  margin: 0;
+  padding: 0;
+}
+
+h2 {
+  text-align: center;
+  color: #ff3c3c;
+}
+
+/* Header */
+header {
+  background-color: #f5f5f5;
+  color: #111;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  border-bottom: 2px solid #ff3c3c;
+}
+
+.logo {
+  font-size: 1.6em;
+  font-weight: bold;
+  color: #00773c;
+}
+
+nav a {
+  color: #111;
+  text-decoration: none;
+  margin-left: 25px;
+  transition: color 0.2s;
+}
+
+nav a:hover {
+  color: #ff3c3c;
+}
+
+nav a.active {
+  color: #ff3c3c;
+  font-weight: bold;
+}
+
+/* Intro */
+.intro {
+  max-width: 900px;
+  margin: 50px auto;
+  text-align: center;
+}
+
+.intro h1 {
+  color: #ff3c3c;
+  font-size: 2em;
+  margin-bottom: 20px;
+}
+
+/* Vidéo */
+.video {
+  text-align: center;
+  margin: 50px auto;
+}
+
+.video-box {
+  width: 80%;
+  max-width: 705px;
+  height: 355px;
+  background-color: #e5e5e5;
+  margin: 20px auto;
+  border-radius: 10px;
+  position: relative;
+}
+
+.play-button {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 3em;
+  color: #ff3c3c;
+}
+
+/* Chronologie */
+.chronologie {
+  max-width: 1000px;
+  margin: 60px auto;
+  text-align: center;
+}
+
+.timeline {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.event {
+  background-color: #f9f9f9;
+  border-left: 5px solid #ff3c3c;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.event h3 {
+  color: #ff3c3c;
+}

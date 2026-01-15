@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>SpeedRun - Inscription</title>
+  <link rel="stylesheet" href="inscription.css">
+</head>
+
+<body>
+  <header>
+    <div class="logo">SpeedRun</div>
+    <nav>
+      <a href="index.html">Accueil</a>
+      <a href="regles.html">Règles</a>
+      <a href="definitions.html">Définitions</a>
+      <a href="inscription.html" class="active">Inscription</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Inscription</h1>
+
+    <form id="formInscription">
+
+      <div class="ligne">
+        <label>Nom</label>
+        <input type="text" id="nom">
+      </div>
+
+      <div class="ligne">
+        <label>Prénom</label>
+        <input type="text" id="prenom">
+      </div>
+
+      <div class="ligne">
+        <label>Civilité</label>
+        <input type="radio" name="civilite" value="M"> Monsieur
+        <input type="radio" name="civilite" value="F"> Madame
+      </div>
+
+      <div class="ligne">
+        <label>Nationalité</label>
+        <select id="nationalite">
+          <option value="">Aucun</option>
+          <option>France</option>
+          <option>Belgique</option>
+          <option>Canada</option>
+          <option>Suisse</option>
+        </select>
+      </div>
+
+      <div class="ligne">
+        <label>Email</label>
+        <input type="text" id="email">
+      </div>
+
+      <div class="ligne">
+        <label>Mot de passe</label>
+        <input type="password" id="password">
+      </div>
+
+      <div class="ligne">
+        <label>Confirmation</label>
+        <input type="password" id="confirmPassword">
+      </div>
+
+      <div class="ligne">
+        <label>Centres d’intérêt (au moins 2)</label>
+        <div class="checkboxes">
+          <label><input type="checkbox" class="sport"> film</label>
+          <label><input type="checkbox" class="sport"> Twitch</label>
+          <label><input type="checkbox" class="sport"> gaming</label>
+          <label><input type="checkbox" class="sport"> speedrun</label>
+          <label><input type="checkbox" class="sport"> montage</label>
+          <label><input type="checkbox" class="sport"> e-sport</label>
+        </div>
+      </div>
+
+      <div id="message"></div>
+
+      <button type="submit">S'inscrire</button>
+
+    </form>
+  </main>
+
+  <script src="inscription.js"></script>
+</body>
+</html>
